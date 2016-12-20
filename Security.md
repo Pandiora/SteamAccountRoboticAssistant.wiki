@@ -10,7 +10,8 @@ But thats not all. There is a third approach which I don't want to use, since it
 
 To sum this thread up: Don't download software from untrusted places. Don't use any shady steam-related userscript/extension/..., even this one and you should be fine. If you want to use this extension you have to decide on your own if you can take the risks and if you have enough experience to know what you're doing.
 
-
+For more explanation I suggest:
+[Blog Chromium](https://blog.chromium.org/2009/12/security-in-depth-extension-system.html)
 
 
 
