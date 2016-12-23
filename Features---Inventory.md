@@ -14,7 +14,7 @@ If you own CS:GO cards you would've noticed there is a button to send those card
 |`level`| the user-level|
 |`Math.max()`| returns 0 if the number gets negative|
 |`2`| we assume community-badge on level 2, because it is easily craftable with SARA|
-|`communitybadgelevel`|there users community-badge level|
+|`communitybadgelevel`|the users community-badge level|
 |`csgobadgelevel`|the users csgo-badge level|
 |`1`|we're substracting one more level because when crafting CS:GO-Badges and turning one of the returned items from crafting into gems we get the gems-badge which is worth another 100XP|
 
