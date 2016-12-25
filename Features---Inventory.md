@@ -6,13 +6,14 @@ This page will cover all implemented features related to inventory and give you 
 
 If you own CS:GO cards you would've noticed there is a button to send those cards to bots. If you click it and press OK afterwards it will check if there are enough tradable cards to craft minimal one badge.(5 cards / 1 of each unique card) If so, the script checks if there are any unlimited accounts which aren't on level 8 and don't have the CSGO-Badge on level 5. Why? Because this is the level you need to get card-drops on Steam-Sales and the CSGO-Badge is one of the cheapest around which will give you (when crafting the badge) items in return which are worth 100 Gems each.(200 Gems per badge) If there is minimal 1 User which is in need for CS:GO-Cards the function will execute further and calculates the amount of badges needed to get to level 8 for each user.
 
-**Formula (per user):** 8 - (level + Math.max(2 - communitybadgelevel) + csgobadgelevel + 1 )
+**Formula (per user):** 
+`Math.max(0, 8 - (level + Math.max(0, 2 - communitybadgelevel) + csgobadgelevel + 1 ))`
 
 | Value| Description         |
 | ----------------------------:|-------------|
 |`8`| the max-level we take in account (for card-drops on Steam-Sale)|
 |`level`| the user-level|
-|`Math.max()`| returns 0 if the number gets negative|
+|`Math.max(0, x)`| returns 0 if the number gets negative|
 |`2`| we assume community-badge on level 2, because it is easily craftable with SARA|
 |`communitybadgelevel`|the users community-badge level|
 |`csgobadgelevel`|the users csgo-badge level|
